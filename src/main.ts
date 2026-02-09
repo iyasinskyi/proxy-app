@@ -19,6 +19,6 @@ async function bootstrap() {
   const port = config.port;
 
   await app.listen(port);
-  Logger.log(`Proxy running on port ${port}`, 'Bootstrap');
+  Logger.log(`Proxy running on port http://localhost:${port}`, 'Bootstrap');
 }
 void bootstrap();

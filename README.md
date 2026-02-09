@@ -1,5 +1,9 @@
 # Proxy app
 
+A NestJS reverse proxy that forwards requests to a configurable upstream website, appends ™ to every exactly-6-letter 
+word in visible HTML text nodes, and rewrites internal links so navigation stays on the proxy. 
+Non-HTML assets (JS, CSS, images) are streamed through unchanged.
+
 ## Configuration
 | Variable | Required | Default | Description |
 |----------|----------|---------|-------------|
