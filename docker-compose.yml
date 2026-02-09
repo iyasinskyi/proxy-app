@@ -1,0 +1,13 @@
+services:
+  proxy:
+    container_name: proxy_app
+    build:
+      context: .
+      target: dev
+    ports:
+      - "${PORT:-3000}:${PORT:-3000}"
+      - "9229:9229"
+    env_file: .env
+    restart: unless-stopped
+    volumes:
+      - .:/app
